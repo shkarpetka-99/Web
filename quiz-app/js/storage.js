@@ -54,6 +54,7 @@ async function withStore(mode, action) {
 const addItem = (item) => withStore('readwrite', (store) => store.put(item));
 const updateItem = (item) => withStore('readwrite', (store) => store.put(item));
 const getAllItems = () => withStore('readonly', (store) => store.getAll());
+const getItem = (id) => withStore('readonly', (store) => store.get(id));
 const deleteItem = (id) => withStore('readwrite', (store) => store.delete(id));
 
 // Одноразово переносить результати з localStorage в IndexedDB.

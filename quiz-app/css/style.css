@@ -129,7 +129,8 @@ section {
     transition: width 0.3s ease;
 }
 
-#questions {
+#questions, 
+.page-card {
     background-color: var(--card-bg);
     padding: 2.5rem 2rem;
     border-radius: 16px;
@@ -317,6 +318,34 @@ footer p {
 
 .timer-wrap canvas {
     display: block;
+}
+
+.start-title {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--purple-main);
+    margin: 0 0 0.5rem;
+}
+
+.answer-btn.is-selected {
+    background-color: var(--purple-main);
+    border-color: var(--purple-dark);
+    color: var(--yellow-accent);
+}
+
+a.action-btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-link:hover .card {
+    box-shadow: 0 6px 16px rgba(91, 33, 182, 0.18);
 }
 
 @media (min-width: 600px) {
