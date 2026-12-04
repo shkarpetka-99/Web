@@ -21,9 +21,9 @@ const CATEGORIES = [
 ];
 
 // Формує URL запиту з урахуванням обраної категорії.
+// Локальний ендпоінт сервера замість opentdb.com.
 function buildApiUrl(category) {
-  return 'https://opentdb.com/api.php?amount=10&type=multiple' +
-    (category ? `&category=${category}` : '');
+  return '/api/questions?amount=10' + (category ? `&category=${category}` : '');
 }
 
 // Розкодовує HTML-сутності (&quot;, &#039; тощо) у звичайний текст.

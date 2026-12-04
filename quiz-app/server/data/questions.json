@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Астрономія",
+        "question": "Яка планета Сонячної системи найбільша?",
+        "correct_answer": "Юпітер",
+        "incorrect_answers": [
+            "Сатурн",
+            "Нептун",
+            "Земля"
+        ]
+    },
+    {
+        "id": 2,
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Географія",
+        "question": "Яка столиця Франції?",
+        "correct_answer": "Париж",
+        "incorrect_answers": [
+            "Мадрид",
+            "Рим",
+            "Берлін"
+        ]
+    },
+    {
+        "id": 3,
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Математика",
+        "question": "Скільки днів у високосному році?",
+        "correct_answer": "366",
+        "incorrect_answers": [
+            "365",
+            "364",
+            "367"
+        ]
+    },
+    {
+        "id": 4,
+        "type": "multiple",
+        "difficulty": "easy",
+        "category": "Географія",
+        "question": "Який океан найбільший за площею?",
+        "correct_answer": "Тихий",
+        "incorrect_answers": [
+            "Атлантичний",
+            "Індійський",
+            "Північний Льодовитий"
+        ]
+    },
+    {
+        "id": 5,
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Хімія",
+        "question": "Який хімічний символ має золото?",
+        "correct_answer": "Au",
+        "incorrect_answers": [
+            "Ag",
+            "Gd",
+            "Go"
+        ]
+    },
+    {
+        "id": 6,
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Література",
+        "question": "Хто є автором збірки «Кобзар»?",
+        "correct_answer": "Тарас Шевченко",
+        "incorrect_answers": [
+            "Іван Франко",
+            "Леся Українка",
+            "Григорій Сковорода"
+        ]
+    },
+    {
+        "id": 7,
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Історія",
+        "question": "У якому році було проголошено незалежність України?",
+        "correct_answer": "1991",
+        "incorrect_answers": [
+            "1989",
+            "1993",
+            "1996"
+        ]
+    },
+    {
+        "id": 8,
+        "type": "multiple",
+        "difficulty": "medium",
+        "category": "Інформатика",
+        "question": "Що означає абревіатура HTML?",
+        "correct_answer": "HyperText Markup Language",
+        "incorrect_answers": [
+            "HighText Machine Language",
+            "Hyperlinks and Text Markup Language",
+            "Home Tool Markup Language"
+        ]
+    },
+    {
+        "id": 9,
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Хімія",
+        "question": "Який хімічний елемент має атомний номер 26?",
+        "correct_answer": "Залізо",
+        "incorrect_answers": [
+            "Нікель",
+            "Кобальт",
+            "Манган"
+        ]
+    },
+    {
+        "id": 10,
+        "type": "multiple",
+        "difficulty": "hard",
+        "category": "Наука про Землю",
+        "question": "Який газ становить найбільшу частку атмосфери Землі?",
+        "correct_answer": "Азот",
+        "incorrect_answers": [
+            "Кисень",
+            "Аргон",
+            "Вуглекислий газ"
+        ]
+    }
+]
