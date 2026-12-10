@@ -4,12 +4,12 @@
         "type": "multiple",
         "difficulty": "easy",
         "category": "Астрономія",
-        "question": "Яка планета Сонячної системи найбільша?",
-        "correct_answer": "Юпітер",
+        "question": "Що робить тег &lt;img src=x onerror=&quot;alert('XSS')&quot;&gt; у браузері?",
+        "correct_answer": "Викликає JavaScript-код",
         "incorrect_answers": [
-            "Сатурн",
-            "Нептун",
-            "Земля"
+            "Відображає зображення",
+            "Показує помилку",
+            "Нічого не робить"
         ]
     },
     {

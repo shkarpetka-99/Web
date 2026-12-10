@@ -7,6 +7,15 @@ const questions = require('./data/questions.json');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+
+app.disable('x-powered-by');
+app.use((req, res, next) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('X-Frame-Options', 'DENY');
+  res.setHeader('Referrer-Policy', 'no-referrer');
+  next();
+});
+
 const ROOT = path.join(__dirname, '..'); // тека з index.html, css/ і js/
 
 // GET /api/questions: локальний набір питань у форматі Open Trivia Database.

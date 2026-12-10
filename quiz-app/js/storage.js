@@ -67,6 +67,7 @@ async function migrateFromLocalStorage() {
     for (const item of old) {
       await addItem(item);
     }
+    localStorage.removeItem(LS_KEY);
   }
   localStorage.setItem(LS_MIGRATED_KEY, 'true');
 }
